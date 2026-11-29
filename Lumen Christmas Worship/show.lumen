@@ -1,0 +1,2299 @@
+{
+  "version": 1,
+  "name": "Christmas Worship",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "bit_depth": 8
+  },
+  "tempo": {
+    "bpm": 72.0
+  },
+  "master": {
+    "opacity": 1.0,
+    "speed": 1.0,
+    "blackout": false,
+    "fx": []
+  },
+  "crossfader": 0.5,
+  "beat_snap": 0,
+  "transition": {
+    "kind": "fade",
+    "seconds": 2.0
+  },
+  "layers": [
+    {
+      "name": "Starburst - Crimson",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Starburst - Parchment Gold",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Starburst - Forest Green",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Starburst - Midnight Navy",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Starstreaks",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Wall Textures",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Stained Glass",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Bokeh",
+      "opacity": 1.0,
+      "blend": "screen",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Golden Sweeps",
+      "opacity": 1.0,
+      "blend": "screen",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Falling Light",
+      "opacity": 1.0,
+      "blend": "screen",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Lyrics (NDI)",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    },
+    {
+      "name": "Worship",
+      "opacity": 1.0,
+      "blend": "alpha",
+      "bypass": false,
+      "solo": false,
+      "side": "none",
+      "fx": []
+    }
+  ],
+  "active_deck": 1,
+  "decks": [
+    {
+      "name": "Christmas",
+      "columns": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "clips": [
+        {
+          "layer": 1,
+          "column": 1,
+          "name": "a Plain",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson a - Plain.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 2,
+          "name": "b Rays",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson b - Rays.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 3,
+          "name": "c Angel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson c - Angel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 4,
+          "name": "d Angel Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson d - Angel Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 5,
+          "name": "e Star",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson e - Star.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 6,
+          "name": "f Star Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson f - Star Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 7,
+          "name": "g Two Angels",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson g - Two Angels.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 8,
+          "name": "h Joy to the World",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson h - Joy to the World.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 9,
+          "name": "i Emmanuel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson i - Emmanuel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 1,
+          "column": 10,
+          "name": "j O Holy Night",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Crimson/Crimson j - O Holy Night.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 1,
+          "name": "a Plain",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold a - Plain.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 2,
+          "name": "b Rays",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold b - Rays.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 3,
+          "name": "c Angel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold c - Angel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 4,
+          "name": "d Angel Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold d - Angel Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 5,
+          "name": "e Star",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold e - Star.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 6,
+          "name": "f Star Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold f - Star Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 7,
+          "name": "g Two Angels",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold g - Two Angels.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 8,
+          "name": "h Joy to the World",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold h - Joy to the World.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 9,
+          "name": "i Emmanuel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold i - Emmanuel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 2,
+          "column": 10,
+          "name": "j O Holy Night",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Parchment Gold/Parchment Gold j - O Holy Night.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 1,
+          "name": "a Plain",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green a - Plain.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 2,
+          "name": "b Rays",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green b - Rays.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 3,
+          "name": "c Angel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green c - Angel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 4,
+          "name": "d Angel Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green d - Angel Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 5,
+          "name": "e Star",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green e - Star.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 6,
+          "name": "f Star Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green f - Star Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 7,
+          "name": "g Two Angels",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green g - Two Angels.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 8,
+          "name": "h Joy to the World",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green h - Joy to the World.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 9,
+          "name": "i Emmanuel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green i - Emmanuel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 3,
+          "column": 10,
+          "name": "j O Holy Night",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Forest Green/Forest Green j - O Holy Night.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 1,
+          "name": "a Plain",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy a - Plain.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 2,
+          "name": "b Rays",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy b - Rays.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 3,
+          "name": "c Angel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy c - Angel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 4,
+          "name": "d Angel Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy d - Angel Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 5,
+          "name": "e Star",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy e - Star.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 6,
+          "name": "f Star Ring",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy f - Star Ring.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 7,
+          "name": "g Two Angels",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy g - Two Angels.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 8,
+          "name": "h Joy to the World",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy h - Joy to the World.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 9,
+          "name": "i Emmanuel",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy i - Emmanuel.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 4,
+          "column": 10,
+          "name": "j O Holy Night",
+          "source": {
+            "kind": "video",
+            "path": "media/Starburst/Midnight Navy/Midnight Navy j - O Holy Night.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 5,
+          "column": 1,
+          "name": "Starstreaks 1",
+          "source": {
+            "kind": "video",
+            "path": "media/Starstreaks/Starstreaks 1.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 5,
+          "column": 2,
+          "name": "Starstreaks 2",
+          "source": {
+            "kind": "video",
+            "path": "media/Starstreaks/Starstreaks 2.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 5,
+          "column": 3,
+          "name": "Starstreaks 3",
+          "source": {
+            "kind": "video",
+            "path": "media/Starstreaks/Starstreaks 3.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 5,
+          "column": 4,
+          "name": "Starstreaks 4",
+          "source": {
+            "kind": "video",
+            "path": "media/Starstreaks/Starstreaks 4.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 5,
+          "column": 5,
+          "name": "Starstreaks 5",
+          "source": {
+            "kind": "video",
+            "path": "media/Starstreaks/Starstreaks 5.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 1,
+          "name": "Wall 11",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 11.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 2,
+          "name": "Wall 12",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 12.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 3,
+          "name": "Wall 13",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 13.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 4,
+          "name": "Wall 14",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 14.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 5,
+          "name": "Wall 15",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 15.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 6,
+          "name": "Wall 16",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 16.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 7,
+          "name": "Wall 17",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 17.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 8,
+          "name": "Wall 18",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 18.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 6,
+          "column": 9,
+          "name": "Wall 19",
+          "source": {
+            "kind": "video",
+            "path": "media/Wall Textures/Wall Texture 19.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 7,
+          "column": 1,
+          "name": "Beams",
+          "source": {
+            "kind": "video",
+            "path": "media/Stained Glass/Stained Glass - Beams.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 7,
+          "column": 2,
+          "name": "Center Light",
+          "source": {
+            "kind": "video",
+            "path": "media/Stained Glass/Stained Glass - Center Light.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 8,
+          "column": 1,
+          "name": "Gold",
+          "source": {
+            "kind": "video",
+            "path": "media/Bokeh/Bokeh - Gold.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 8,
+          "column": 2,
+          "name": "Silver Peach",
+          "source": {
+            "kind": "video",
+            "path": "media/Bokeh/Bokeh - Silver Peach.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 8,
+          "column": 3,
+          "name": "Ruby Emerald",
+          "source": {
+            "kind": "video",
+            "path": "media/Bokeh/Bokeh - Ruby Emerald.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 9,
+          "column": 1,
+          "name": "Diagonal",
+          "source": {
+            "kind": "video",
+            "path": "media/Golden Sweeps/Golden Sweeps - Diagonal.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 9,
+          "column": 2,
+          "name": "Fan",
+          "source": {
+            "kind": "video",
+            "path": "media/Golden Sweeps/Golden Sweeps - Fan.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 10,
+          "column": 1,
+          "name": "Amber",
+          "source": {
+            "kind": "video",
+            "path": "media/Falling Light/Falling Light - Amber.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 10,
+          "column": 2,
+          "name": "Blue",
+          "source": {
+            "kind": "video",
+            "path": "media/Falling Light/Falling Light - Blue.mov"
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": []
+        },
+        {
+          "layer": 12,
+          "column": 1,
+          "name": "The Steadfast Love",
+          "source": {
+            "kind": "text",
+            "text": "The Steadfast Love",
+            "items": [
+              "The Steadfast Love"
+            ],
+            "item": 1,
+            "item_names": [
+              "Title"
+            ],
+            "font": {
+              "family": "Playfair Display",
+              "weight": 600,
+              "italic": false
+            },
+            "size": 80.0,
+            "color": "#fff6e8",
+            "align": "center",
+            "case": "as_typed",
+            "letter_spacing": 0.0,
+            "line_height": 1.2,
+            "wrap": 1760.0,
+            "outline": {
+              "width": 0.0,
+              "color": "#000000"
+            },
+            "shadow": {
+              "x": 0.0,
+              "y": 3.0,
+              "blur": 18.0,
+              "color": "#000000",
+              "opacity": 0.9
+            },
+            "layout": "single",
+            "step": {
+              "mode": "off",
+              "every": 4.0,
+              "transition": "fade",
+              "fade": 0.8
+            }
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": [],
+          "color": "blue"
+        },
+        {
+          "layer": 12,
+          "column": 2,
+          "name": "More Than a Song",
+          "source": {
+            "kind": "text",
+            "text": "More Than a Song",
+            "items": [
+              "More Than a Song"
+            ],
+            "item": 1,
+            "item_names": [
+              "Title"
+            ],
+            "font": {
+              "family": "Raleway",
+              "weight": 600,
+              "italic": false
+            },
+            "size": 80.0,
+            "color": "#ffffff",
+            "align": "center",
+            "case": "as_typed",
+            "letter_spacing": 0.0,
+            "line_height": 1.2,
+            "wrap": 1760.0,
+            "outline": {
+              "width": 0.0,
+              "color": "#000000"
+            },
+            "shadow": {
+              "x": 0.0,
+              "y": 3.0,
+              "blur": 18.0,
+              "color": "#000000",
+              "opacity": 0.9
+            },
+            "layout": "single",
+            "step": {
+              "mode": "off",
+              "every": 4.0,
+              "transition": "fade",
+              "fade": 0.8
+            }
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": [],
+          "color": "blue"
+        },
+        {
+          "layer": 12,
+          "column": 3,
+          "name": "Who Is Like You",
+          "source": {
+            "kind": "text",
+            "text": "Who Is Like You",
+            "items": [
+              "Who Is Like You"
+            ],
+            "item": 1,
+            "item_names": [
+              "Title"
+            ],
+            "font": {
+              "family": "Lora",
+              "weight": 600,
+              "italic": false
+            },
+            "size": 80.0,
+            "color": "#fff8ee",
+            "align": "center",
+            "case": "as_typed",
+            "letter_spacing": 0.0,
+            "line_height": 1.2,
+            "wrap": 1760.0,
+            "outline": {
+              "width": 0.0,
+              "color": "#000000"
+            },
+            "shadow": {
+              "x": 0.0,
+              "y": 3.0,
+              "blur": 18.0,
+              "color": "#000000",
+              "opacity": 0.9
+            },
+            "layout": "single",
+            "step": {
+              "mode": "off",
+              "every": 4.0,
+              "transition": "fade",
+              "fade": 0.8
+            }
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": [],
+          "color": "blue"
+        },
+        {
+          "layer": 12,
+          "column": 4,
+          "name": "The Champion of the Hosts Above",
+          "source": {
+            "kind": "text",
+            "text": "The Champion of the Hosts Above",
+            "items": [
+              "The Champion of the Hosts Above"
+            ],
+            "item": 1,
+            "item_names": [
+              "Title"
+            ],
+            "font": {
+              "family": "Cinzel",
+              "weight": 700,
+              "italic": false
+            },
+            "size": 72.0,
+            "color": "#ffeccc",
+            "align": "center",
+            "case": "as_typed",
+            "letter_spacing": 0.0,
+            "line_height": 1.2,
+            "wrap": 1760.0,
+            "outline": {
+              "width": 0.0,
+              "color": "#000000"
+            },
+            "shadow": {
+              "x": 0.0,
+              "y": 3.0,
+              "blur": 18.0,
+              "color": "#000000",
+              "opacity": 0.9
+            },
+            "layout": "single",
+            "step": {
+              "mode": "off",
+              "every": 4.0,
+              "transition": "fade",
+              "fade": 0.8
+            }
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": [],
+          "color": "blue"
+        },
+        {
+          "layer": 12,
+          "column": 5,
+          "name": "He Is Lord",
+          "source": {
+            "kind": "text",
+            "text": "He Is Lord",
+            "items": [
+              "He Is Lord"
+            ],
+            "item": 1,
+            "item_names": [
+              "Title"
+            ],
+            "font": {
+              "family": "Cinzel",
+              "weight": 700,
+              "italic": false
+            },
+            "size": 72.0,
+            "color": "#ffeccc",
+            "align": "center",
+            "case": "as_typed",
+            "letter_spacing": 0.0,
+            "line_height": 1.2,
+            "wrap": 1760.0,
+            "outline": {
+              "width": 0.0,
+              "color": "#000000"
+            },
+            "shadow": {
+              "x": 0.0,
+              "y": 3.0,
+              "blur": 18.0,
+              "color": "#000000",
+              "opacity": 0.9
+            },
+            "layout": "single",
+            "step": {
+              "mode": "off",
+              "every": 4.0,
+              "transition": "fade",
+              "fade": 0.8
+            }
+          },
+          "opacity": 1.0,
+          "speed": 1.0,
+          "direction": "forward",
+          "mode": "loop",
+          "in_s": null,
+          "out_s": null,
+          "sync": {
+            "kind": "free"
+          },
+          "trigger_style": "normal",
+          "fit": "fill",
+          "transform": {
+            "x": 0.0,
+            "y": 0.0,
+            "scale": 1.0,
+            "rotation": 0.0
+          },
+          "cues": [],
+          "fx": [],
+          "color": "blue"
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "input": {
+        "kind": "key",
+        "code": "Space"
+      },
+      "addr": "/tempo/tap",
+      "mode": "hold",
+      "low": 0.0,
+      "high": 1.0,
+      "invert": false,
+      "pickup": false
+    },
+    {
+      "input": {
+        "kind": "key",
+        "code": "ArrowRight"
+      },
+      "addr": "/layer/12/text/next",
+      "mode": "hold",
+      "low": 0.0,
+      "high": 1.0,
+      "invert": false,
+      "pickup": false
+    },
+    {
+      "input": {
+        "kind": "key",
+        "code": "ArrowLeft"
+      },
+      "addr": "/layer/12/text/prev",
+      "mode": "hold",
+      "low": 0.0,
+      "high": 1.0,
+      "invert": false,
+      "pickup": false
+    },
+    {
+      "input": {
+        "kind": "key",
+        "code": "KeyC"
+      },
+      "addr": "/layer/12/clear",
+      "mode": "hold",
+      "low": 0.0,
+      "high": 1.0,
+      "invert": false,
+      "pickup": false
+    }
+  ]
+}

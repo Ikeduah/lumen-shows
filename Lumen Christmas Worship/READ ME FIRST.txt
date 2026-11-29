@@ -1,0 +1,32 @@
+LUMEN CHRISTMAS WORSHIP SHOW  -  1 deck, 11 layers, 63 clips
+
+SET UP (one time)
+1. Unzip ALL FOUR zip files into the same place, for example D:\Shows\.
+   They fill one folder called "Lumen Christmas Worship".
+2. In Lumen, open the Library and add that folder.
+3. Press Convert all. Pick HAP Q if Lumen asks (smoother dark gradients).
+   Each MP4 gets a .mov with the same name next to it.
+   Or double-click "Convert to HAP.bat" (needs ffmpeg).
+4. Open show.lumen. Keep the folder together.
+
+LAYERS - one kind of background per row (top row is drawn on top)
+11 Lyrics (NDI)            empty - add your ProPresenter NDI source here
+10 Falling Light           Amber, Blue                        (screen)
+ 9 Golden Sweeps           Diagonal, Fan                      (screen)
+ 8 Bokeh                   Gold, Silver Peach, Ruby Emerald   (screen)
+ 7 Stained Glass           Beams, Center Light
+ 6 Wall Textures           Wall 11 to Wall 19
+ 5 Starstreaks             Starstreaks 1 to 5
+ 4 Starburst Midnight Navy a to j
+ 3 Starburst Forest Green  a to j
+ 2 Starburst Parchment Gold a to j
+ 1 Starburst Crimson       a to j
+Starburst a to j: a Plain, b Rays, c Angel, d Angel Ring, e Star, f Star Ring,
+g Two Angels, h Joy to the World, i Emmanuel, j O Holy Night.
+
+PLAYING IT
+- Layers 1 to 7 fill the whole screen. If two of them play, the higher one
+  covers the lower one. Clear a layer to show the one below.
+- Screen layers (8 to 10) add light on top of whatever plays below.
+- Every clip: full opacity, normal speed, loops. 2 second fade between clips.
+- Space taps the tempo. No column keys, so nothing fires a whole column.
